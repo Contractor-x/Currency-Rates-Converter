@@ -2,6 +2,8 @@ import tkinter as tk
 from tkinter import messagebox
 from currency_backend import convert_currency
 
+import utils.transport
+import utils.session
 def perform_conversion():
     """Handles conversion when the button is clicked"""
     try:
